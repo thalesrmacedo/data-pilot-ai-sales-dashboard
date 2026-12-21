@@ -143,9 +143,3 @@ O arquivo original fica em `data/raw/sales.csv`. A versão tratada fica em `data
 ## Regras das métricas
 - Receita, pedidos, ticket médio e clientes únicos consideram apenas pedidos concluídos.
 - Taxa de cancelamento = pedidos cancelados / total de pedidos.
-
-## 👨‍💻 Autor
-
-**Thales Macedo**
-
-[GitHub](https://github.com/thalesrmacedo)
