@@ -1,14 +1,14 @@
-# 📊 Data Pilot — Intelligent Sales Analytics
+# Data Pilot — Intelligent Sales Analytics
 
 Dashboard interativo de vendas desenvolvido em Python, integrado a um agente de Inteligência Artificial que permite consultar métricas e indicadores utilizando linguagem natural.
 
 O projeto combina análise de dados, visualização interativa e integração com LLMs por meio do OpenRouter.
 
-## 🎯 Objetivo
+## Objetivo
 
 Desenvolver uma aplicação capaz de transformar dados de vendas em informações acessíveis, permitindo tanto a visualização de indicadores em um dashboard quanto consultas realizadas diretamente a um agente de IA.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 ### Dashboard de vendas
 - Receita total de vendas concluídas.
@@ -26,7 +26,7 @@ Desenvolver uma aplicação capaz de transformar dados de vendas em informaçõe
 - Execução de funções Python para obtenção das métricas.
 - Respostas baseadas nos resultados calculados pelo código.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
 |---|---|
@@ -38,7 +38,7 @@ Desenvolver uma aplicação capaz de transformar dados de vendas em informaçõe
 | OpenAI SDK | Comunicação com a API e chamadas de ferramentas |
 | Python-dotenv | Gerenciamento de variáveis de ambiente |
 
-## 🧠 Arquitetura do projeto
+## Arquitetura do projeto
 
 O projeto foi organizado em camadas, separando o processamento dos dados, o cálculo das métricas, a interface e a integração com o agente de IA.
 
@@ -63,7 +63,7 @@ data-pilot-ai-sales-dashboard/
 └── README.md
 ```
 
-## 🤖 Como funciona o agente de IA?
+## Como funciona o agente de IA?
 
 A aplicação utiliza o conceito de Function Calling para conectar o modelo de linguagem às funções Python responsáveis pelos cálculos.
 
@@ -77,7 +77,7 @@ O fluxo funciona da seguinte maneira:
 
 **Princípio fundamental:** o Python é responsável pelos cálculos; a IA interpreta as perguntas e comunica os resultados. Dessa forma, as métricas não dependem de estimativas geradas pelo modelo.
 
-## 📈 Regras de negócio
+## Regras de negócio
 
 As métricas seguem critérios específicos:
 
@@ -87,7 +87,7 @@ As métricas seguem critérios específicos:
 - Clientes únicos: quantidade de clientes com pedidos concluídos.
 - Taxa de cancelamento: proporção de pedidos cancelados em relação ao total de pedidos.
 
-## ⚙️ Como executar o projeto
+## Como executar o projeto
 
 ### 1. Clonar o repositório
 
@@ -133,9 +133,16 @@ streamlit run app.py
 
 A aplicação estará disponível em `http://localhost:8501`.
 
-## 🔐 Segurança
+## Segurança
 
 A chave de API deve ser armazenada exclusivamente no arquivo `.env`, que não deve ser enviado ao repositório. O arquivo `.gitignore` está configurado para evitar sua publicação.
+
+## Dados
+O arquivo original fica em `data/raw/sales.csv`. A versão tratada fica em `data/processed/sales_clean.csv`, usando `;` como separador e vírgula como separador decimal.
+
+## Regras das métricas
+- Receita, pedidos, ticket médio e clientes únicos consideram apenas pedidos concluídos.
+- Taxa de cancelamento = pedidos cancelados / total de pedidos.
 
 ## 👨‍💻 Autor
 
