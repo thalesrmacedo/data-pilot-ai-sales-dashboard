@@ -1,4 +1,4 @@
-# Data Pilot — Intelligent Sales Analytics
+# Data Pilot - Intelligent Sales Analytics
 
 Dashboard interativo de vendas desenvolvido em Python, integrado a um agente de Inteligência Artificial que permite consultar métricas e indicadores utilizando linguagem natural.
 
@@ -143,3 +143,10 @@ O arquivo original fica em `data/raw/sales.csv`. A versão tratada fica em `data
 ## Regras das métricas
 - Receita, pedidos, ticket médio e clientes únicos consideram apenas pedidos concluídos.
 - Taxa de cancelamento = pedidos cancelados / total de pedidos.
+
+## Ideias para Evoluir
+
+| Melhoria | Descrição | Status |
+|---|---|---|
+| Classificador por margem | Adicionar um gráfico de ranking das cidades com maior receita, permitindo identificar diferenças de desempenho entre localidades. | 🔄 Em andamento |
+| Consultas com filtros temporais | Aampliar as ferramentas do agente de IA para permitir perguntas sobre períodos específicos, como "Qual foi a receita no primeiro trimestre?" ou "Quais foram os meses com maior faturamento?" | 🔄 Em andamento |
